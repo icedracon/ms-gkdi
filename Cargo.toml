@@ -1,10 +1,10 @@
 [package]
 name = "ms-gkdi"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.74"
 authors = ["zevs"]
-description = "MS-GKDI Group Key Distribution — L0/L1/L2 seed-key tree walk + ISDKey GetKey RPC, extracted from dpapi-ng (pre-alpha, unvalidated crypto — see README, do not publish)"
+description = "MS-GKDI Group Key Distribution — L0/L1/L2 seed-key tree walk + ISDKey GetKey RPC, extracted from dpapi-ng (pre-alpha, unvalidated crypto — see README)"
 license = "MIT"
 repository = "https://github.com/icedracon/ms-gkdi"
 documentation = "https://docs.rs/ms-gkdi"
